@@ -8,8 +8,8 @@
   font-family: "Roboto", sans-serif;
 }
 body {
-  background-color: #5f27cd;
-  color: #f5f6fa;
+  background-color: #c0392b;
+  color: #ecf0f1;
 }
 li {
   list-style: none;
@@ -75,21 +75,21 @@ header .profile-avatar {
 }
 .projects-list-item a {
   text-decoration: none;
-  background-color: #1dd1a1;
+  background-color: #ecf0f1;
   width: 85%;
   margin: 0 auto;
   display: block;
   padding: 16px 20px;
   margin-bottom: 16px;
   text-align: center;
-  color: #f5f6fa;
+  color: #c0392b;
   font-weight: bold;
   border-radius: 30px;
-  border: 2px solid #1dd1a1;
+  border: 3px solid #ecf0f1;
 }
 .projects-list-item a:hover {
-  color: #1dd1a1;
-  border: 2px solid #1dd1a1;
+  color: #ecf0f1;
+  border: 3px solid #ecf0f1;
   background-color: transparent;
   transition: all ease 0.5s;
 }
