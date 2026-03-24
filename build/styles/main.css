@@ -75,7 +75,7 @@ header .profile-avatar {
 }
 .projects-list-item a {
   text-decoration: none;
-  background-color: #ecf0f1;
+  background-color: #dcdde1;
   width: 85%;
   margin: 0 auto;
   display: block;
@@ -85,11 +85,11 @@ header .profile-avatar {
   color: #c0392b;
   font-weight: bold;
   border-radius: 30px;
-  border: 3px solid #ecf0f1;
+  border: 3px solid #dcdde1;
 }
 .projects-list-item a:hover {
-  color: #ecf0f1;
-  border: 3px solid #ecf0f1;
+  color: #dcdde1;
+  border: 3px solid #dcdde1;
   background-color: transparent;
   transition: all ease 0.5s;
 }
